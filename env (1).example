@@ -1,0 +1,6 @@
+DATABASE_URL=sqlite:///./predictive_bi.db
+SECRET_KEY=replace-this-with-a-long-random-secret
+ACCESS_TOKEN_MINUTES=60
+
+# Comma-separated frontend origins; include your deployed Render frontend URL.
+FRONTEND_ORIGINS=http://localhost:5173,http://127.0.0.1:5173
